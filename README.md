@@ -1,0 +1,2 @@
+# Eventqora
+Event Management Platform
