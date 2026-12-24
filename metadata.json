@@ -1,0 +1,6 @@
+{
+  "name": "Eventqora",
+  "description": "Every Event, Beautifully Crafted. Luxury event management platform for weddings, corporate galas, engagements, milestones, bookings, and gallery curation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
