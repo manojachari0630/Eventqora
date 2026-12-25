@@ -1,10 +1,10 @@
-# Eventqora – Smart Event Management Platform
+# Eventqora –  Event Management Platform
 
 ### Every Event, Beautifully Crafted.
 
 ## About the Project
 
-Eventqora is a smart event management platform designed to simplify the planning and management of special occasions. It provides a convenient way for customers to explore event services, view packages, book events, and manage their bookings through a single platform.
+Eventqora is a event management platform designed to simplify the planning and management of special occasions. It provides a convenient way for customers to explore event services, view packages, book events, and manage their bookings through a single platform.
 
 From weddings and engagements to birthdays, anniversaries, corporate events, and private parties, Eventqora helps make every celebration memorable.
 
@@ -96,28 +96,6 @@ cd Eventqora
 ```bash
 npm install
 ```
-
-### 4. Configure Environment Variables
-
-Create a `.env.local` file in the project root directory and add:
-
-```env
-VITE_SUPABASE_URL=YOUR_SUPABASE_PROJECT_URL
-VITE_SUPABASE_ANON_KEY=YOUR_SUPABASE_PUBLISHABLE_KEY
-VITE_SUPABASE_STORAGE_BUCKET=eventora-gallery
-```
-
-Replace the placeholder values with your existing Supabase project details.
-
-Never expose your Supabase service role key or other secret keys in frontend code.
-
-### 5. Start the Development Server
-
-```bash
-npm run dev
-```
-
-Open the local URL displayed in your terminal to access Eventqora.
 
 ## Database
 
